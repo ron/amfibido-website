@@ -54,11 +54,20 @@ Total Power = Base power fighter + Base power equipment + Power from abilities +
 
 **Example — Wrist Wraps:** This equipment has **no printed base power**. Its conditional "+2 power" (when a fighter entered the dojo this round) is **ability power** — it is not base power. Newt and Axolotl do not double it; Marbled Salamander and Siren Salamander do not copy it. Silent Lee does not apply to Wrist Wraps.
 
+**Example — Axolotl and Chameleon Skin:** Start with this sentence and do not paraphrase it: “Axolotl only doubles the base power bonus from equipment.” Chameleon Skin sets the fighter’s own base power to the highest base power among your fighters. That is fighter base power, not an equipment base-power bonus, so it is not doubled. Printed base power on other equipment on that fighter is doubled.
+
 ## Neutralize
 **Principle:** Neutralize ignores **abilities** (including ability-granted power). It does **not** remove printed base power or fighter type.
 
 **Mutual neutralize:** An ability that says “Neutralize …” is itself an ability. If that ability is neutralized, it does nothing — so it cannot neutralize the other side.
 - Apply this whenever both sides have neutralize effects (not only one famous pair). Example: Hypnotoad neutralizes opposing fighter and equipment abilities → Bo Staff’s neutralize ability is off → Bo Staff does not neutralize Hypnotoad’s equipment. Equipment base power was never stripped by neutralize either way.
+
+## Double loss
+**Principle:** When a card says “double loss,” state what that means. Do not stop at the phrase.
+
+**Sumo Turtle:** It does not retire after a round. When you mention double loss, use this sentence and do not paraphrase it: “If you lose the round with this fighter, your opponent moves their score marker 2 spaces instead of 1.” That applies in every round where Sumo Turtle is still your fighter and you lose the round.
+
+**Desert Tortoise and Sumo Turtle:** Desert Tortoise says “Neutralize all abilities of your turtles.” Sumo Turtle is one of your turtles, so while both are in play its double-loss ability is ignored. If asked whether Desert Tortoise disables the double loss, the first word is **Yes**.
 
 ## Knockout vs “knocked out after the fight”
 **Keyword Knockout:** When the fighter with Knockout **wins** the fight, the **opposing** fighter is knocked out. It does **not** knock out a fighter that won (or drew) the fight.
@@ -90,6 +99,11 @@ Power gained this way is ability power. It resets to 0 at the end of the round. 
 **Smoke Bomb:** `Retire this from play: The fighter gains +5.` Playing it does not retire it. You activate it in the action phase, instead of playing a card from hand: retire the Smoke Bomb, then the fighter gains +5. It does not retire when the fighter wins. Retiring it does not stop you from acting in that dojo or putting a fighter there.
 
 Playing an action or combo from hand is not an action ability. Examples: Meditate, Concentrate, and Open Palm Strike’s discard-to-give-boomerang, which is paid when you play that combo. Static text and “when/if” text are not action abilities either.
+
+## Discarding from hand
+**Principle:** You discard a card from your hand only when a cost or an effect says to. The action phase is play a fighter, play equipment, play an action, activate an action ability, or pass. There is no “discard a card from your hand” action.
+
+A line that says “When this is discarded from your hand, …” (Black Toad, Bogart Toad) is a trigger, not permission to discard that card. The draw happens only when some other card discards it from your hand. If the rules and the card do not say you may discard it, answer **No**.
 
 ## Boomerang
 **Principle:** A combo move with Boomerang goes to the cooldown zone at the end of the round instead of the discard pile. It can be used again after the next round. When you explain a combo that has Boomerang, such as Tag Team, say “cooldown zone”. Do not stop at the word Boomerang.

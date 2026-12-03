@@ -149,6 +149,12 @@ LEVEL: I
 BASE_POWER: 2
 CARD_TYPE: Fighter - Toad
 ABILITY: When this is discarded from your hand, draw a level I card.
+COMMENTS:
+  - This does not let you discard the card. The draw happens only when another card discards it from your hand.
+COMMENTS_NL:
+  - Dit laat je de kaart niet afleggen. Het trekken gebeurt alleen als een andere kaart hem uit je hand aflegt.
+COMMENTS_DE:
+  - Das erlaubt dir nicht, die Karte abzuwerfen. Das Ziehen passiert nur, wenn eine andere Karte sie aus deiner Hand abwirft.
 ----
 CARD: Gecko
 LEVEL: I
@@ -352,6 +358,12 @@ LEVEL: II
 BASE_POWER: 4
 CARD_TYPE: Fighter - Toad
 ABILITY: When this is discarded from your hand, draw a level II card.
+COMMENTS:
+  - This does not let you discard the card. The draw happens only when another card discards it from your hand.
+COMMENTS_NL:
+  - Dit laat je de kaart niet afleggen. Het trekken gebeurt alleen als een andere kaart hem uit je hand aflegt.
+COMMENTS_DE:
+  - Das erlaubt dir nicht, die Karte abzuwerfen. Das Ziehen passiert nur, wenn eine andere Karte sie aus deiner Hand abwirft.
 ----
 CARD: Brown Snake
 LEVEL: II

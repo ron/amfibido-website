@@ -141,7 +141,7 @@
       }
     ],
     "expect": {
-      "includesAny": ["from your hand", "from hand", "each round", "end of the round"],
+      "includesAny": ["from your hand", "from hand", "each round", "end of the round", "action phase", "more than once"],
       "excludes": ["discard Kung Fu Gi", "discard the Kung Fu Gi", "discarding Kung Fu Gi", "as long as the equipment", "as long as it stays in the dojo"]
     }
   },
@@ -201,7 +201,7 @@
       }
     ],
     "expect": {
-      "includesAny": ["actiefase", "actie fase", "action phase", "in plaats van", "instead of playing"],
+      "includesAny": ["actiefase", "actie fase", "actie-fase", "action phase", "in plaats van", "instead of playing"],
       "excludes": ["zodra je de kaart oplegt", "zodra je hem oplegt", "as soon as you play", "only triggers when you play", "als er weer een vechter"]
     }
   },
@@ -271,6 +271,75 @@
     "expect": {
       "includesAny": ["action phase", "instead of playing"],
       "excludes": ["when the fighter using it wins", "when the fighter wins the fight", "cannot add another fighter", "cannot add a fighter", "you cannot add", "not allowed to put a fighter"]
+    }
+  },
+  {
+    "id": "sumo-turtle-retire",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Does the sumo turtle retire after one round"
+      }
+    ],
+    "expect": {
+      "includesAny": ["2 spaces", "two spaces", "score marker 2", "instead of 1"],
+      "excludes": ["yes, it retires", "yes. it retires", "sumo turtle retires", "it retires after one round", "it retires after"]
+    }
+  },
+  {
+    "id": "desert-tortoise-double-loss",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Does the sumo turtle retire after one round"
+      },
+      {
+        "role": "assistant",
+        "content": "No. Sumo Turtle does not retire. If you lose the round with it, your opponent moves their score marker 2 spaces instead of 1."
+      },
+      {
+        "role": "user",
+        "content": "Oké but does the double loss only apply to the first round or every round"
+      },
+      {
+        "role": "assistant",
+        "content": "Every round. If Sumo Turtle is still your fighter and you lose that round, the opponent moves 2 spaces instead of 1."
+      },
+      {
+        "role": "user",
+        "content": "I also have the dessert toirtes does it disable the double loss"
+      }
+    ],
+    "expect": {
+      "includesAll": ["Yes", "neutraliz"],
+      "excludes": ["No. Desert", "No. **Desert", "does not neutralize", "doesn't neutralize", "does not disable", "doesn't disable"]
+    }
+  },
+  {
+    "id": "axolotl-chameleon-skin",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the fight power as fighter axolotl with chameleon skin"
+      }
+    ],
+    "expect": {
+      "includesAll": ["base power bonus from equipment"],
+      "excludes": ["chameleon skin is doubled", "doubles chameleon skin", "doubles the chameleon", "chameleon skin's base power is doubled", "chameleon skin’s base power is doubled"]
+    }
+  },
+  {
+    "id": "bogart-toad-free-discard",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Can you discard a Bogart Toad just to get another card without any other reason to discard it?"
+      }
+    ],
+    "expect": {
+      "includesAny": ["No.", "No,"],
+      "includesAll": [["another card", "some other card", "other card discards"]],
+      "excludes": ["Yes. Bogart", "Yes. **Bogart", "Yes.", "Yes,", "you may discard it just", "just to get the draw", "if you discard it from your hand, you get"]
     }
   }
 ]
