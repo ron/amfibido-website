@@ -16,3 +16,6 @@ npm-debug.log*
 
 # Generated homepage image variants
 images/optimized/
+
+# Temporary drop folder for translation source files
+_incoming/

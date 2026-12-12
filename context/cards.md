@@ -36,6 +36,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Diese Ausrüstung hat keine gedruckte Grundstärke. Die +2 aus ihrer Fähigkeit ist Fähigkeitsstärke, keine Grundstärke.
   - Molch und Axolotl verdoppeln diesen Bonus nicht. Marmorsalamander und Sirenen-Salamander kopieren ihn nicht.
+COMMENTS_IT:
+  - Questo equipaggiamento non ha potere di base stampato. Il +2 della sua abilità è potere da abilità, non potere di base.
+  - Tritone e Assolotto non raddoppiano questo bonus. Salamandra di Marmo e Salamandra Sirena non lo copiano.
 ----
 CARD: Newt
 LEVEL: I
@@ -51,6 +54,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dieser Kämpfer verdoppelt die Grundstärke, die er von Ausrüstung erhält — die Grundstärke, die auf der Ausrüstungskarte gedruckt steht.
   - Stärke aus Fähigkeiten von Ausrüstung wird nicht verdoppelt. Nur gedruckte Grundstärke von Ausrüstung zählt.
+COMMENTS_IT:
+  - Questo allievo raddoppia il potere di base che riceve dal suo equipaggiamento — il potere di base stampato sulla carta equipaggiamento.
+  - Il potere dato dalle abilità dell'equipaggiamento non viene raddoppiato. Conta solo il potere di base stampato sull'equipaggiamento.
 ----
 CARD: Nipple Twist
 LEVEL: I
@@ -85,6 +91,8 @@ COMMENTS_NL:
   - Als Bijtschildpad zichzelf zou verwijderen wanneer je de ronde wint, kies je de volgorde: je mag de vechter terug naar je hand sturen in plaats van hem te verwijderen.
 COMMENTS_DE:
   - Wenn die Schnappschildkröte sich selbst aus dem Spiel entfernen würde, sobald du die Runde gewinnst, bestimmst du die Reihenfolge: du darfst den Kämpfer auf deine Hand zurücknehmen, statt ihn aus dem Spiel zu entfernen.
+COMMENTS_IT:
+  - Se la Tartaruga Azzannatrice si ritirerebbe dal gioco quando vinci il Round, scegli tu l'ordine: puoi riprendere l'allievo in mano invece di ritirarlo.
 ----
 CARD: Tree Frog
 LEVEL: I
@@ -100,6 +108,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Diese +3 gilt einmal für jeden Kombo-Move, der auf diesen Kämpfer gespielt wird. Zwei Kombo-Moves geben +6 aus dieser Fähigkeit, plus die eigene Stärke dieser Kombos.
   - Ein Kombo-Move ohne Stärkewert, wie Metamorphose, gibt diese zusätzliche Stärke nicht.
+COMMENTS_IT:
+  - Questo +3 si applica una volta per ogni mossa combo giocata su questo allievo. Due mosse combo danno +6 da questa abilità, più il potere delle combo stesse.
+  - Una mossa combo senza valore di potere, come Metamorfosi, non dà questo potere addizionale.
 ----
 CARD: Focus
 LEVEL: I
@@ -111,6 +122,8 @@ COMMENTS_NL:
   - Kaarten die je laat zien maar niet kiest, komen onderop het deck in willekeurige volgorde.
 COMMENTS_DE:
   - Karten, die du aufdeckst, aber nicht wählst, kommen in zufälliger Reihenfolge unter das Deck.
+COMMENTS_IT:
+  - Le carte rivelate ma non scelte vanno in fondo al mazzo in ordine casuale.
 ----
 CARD: White Belt
 LEVEL: I
@@ -128,6 +141,10 @@ COMMENTS_DE:
   - Diese +3 gilt einmal für jeden Kombo-Move auf diesem Kämpfer. Zwei Kombo-Moves geben +6 vom Gürtel, plus die eigene Stärke dieser Kombos.
   - Der Yellow Belt folgt derselben Regel. Liegen beide auf dem Kämpfer, gilt jeder für jeden Kombo-Move.
   - Ein Kombo-Move ohne Stärkewert, wie Metamorphose, gibt diese zusätzlichen +3 nicht.
+COMMENTS_IT:
+  - Questo +3 si applica una volta per ogni mossa combo giocata su quell'allievo. Due mosse combo danno +6 dalla cintura, più il potere delle combo stesse.
+  - La Cintura Gialla segue la stessa regola. Se l'allievo le ha entrambe, ognuna si applica per ogni mossa combo.
+  - Una mossa combo senza valore di potere, come Metamorfosi, non dà questo +3 addizionale.
 ----
 CARD: Spawn
 LEVEL: I
@@ -143,6 +160,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dieser Auslöser wird am Ende der Runde abgehandelt.
   - Liegt Barbed Wire im selben Dojo, lösen beide Sieg-Effekte aus. Du bestimmst die Reihenfolge. In beiden Reihenfolgen verlierst du diesen Kämpfer. Barbed Wire bleibt liegen und entfernt sich nicht selbst.
+COMMENTS_IT:
+  - Questo effetto si risolve alla fine del Round.
+  - Se il Filo Spinato è nello stesso Dojo, si attivano entrambi gli effetti di vittoria. Scegli tu l'ordine. In entrambi i casi questo allievo è perso. Il Filo Spinato resta; non si ritira da solo.
 ----
 CARD: Black Toad
 LEVEL: I
@@ -155,6 +175,8 @@ COMMENTS_NL:
   - Dit laat je de kaart niet afleggen. Het trekken gebeurt alleen als een andere kaart hem uit je hand aflegt.
 COMMENTS_DE:
   - Das erlaubt dir nicht, die Karte abzuwerfen. Das Ziehen passiert nur, wenn eine andere Karte sie aus deiner Hand abwirft.
+COMMENTS_IT:
+  - Questa carta non ti permette di scartarla. Peschi solo quando un'altra carta la fa scartare dalla tua mano.
 ----
 CARD: Gecko
 LEVEL: I
@@ -227,6 +249,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Die +* zählt als Grundstärke und entspricht dem Level der Kämpferkarte.
   - Wenn die Fähigkeit dieser Ausrüstung neutralisiert wird, wird +* zu 0.
+COMMENTS_IT:
+  - Il +* conta come potere di base ed è uguale al livello della carta dell'allievo.
+  - Se l'abilità di questo equipaggiamento viene neutralizzata, il +* diventa 0.
 ----
 CARD: Pygmy Chameleon
 LEVEL: II
@@ -239,6 +264,8 @@ COMMENTS_NL:
   - Als Kameleonenhuid ook de basiskracht van deze vechter beïnvloedt, kies je welk effect je eerst toepast.
 COMMENTS_DE:
   - Wenn Chamäleonhaut ebenfalls die Grundstärke dieses Kämpfers beeinflusst, bestimmst du, welcher Effekt zuerst gilt.
+COMMENTS_IT:
+  - Se anche la Pelle di Camaleonte influenza il potere di base di questo allievo, scegli tu quale effetto applicare per primo.
 ----
 CARD: Right Hook
 LEVEL: II
@@ -282,6 +309,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dieser Kämpfer erhält die Grundstärke von Ausrüstung in den direkt angrenzenden Dojos (links oder rechts).
   - Zusätzliche Stärke aus Fähigkeiten von Ausrüstung wird nicht übertragen — eine aktivierte Kung Fu Gi mit +3 gibt diesem Kämpfer zum Beispiel kein +3.
+COMMENTS_IT:
+  - Questo allievo aggiunge il potere di base dell'equipaggiamento nei Dojo direttamente accanto (a sinistra o a destra).
+  - Il potere extra dalle abilità dell'equipaggiamento non viene trasferito — ad esempio, un Kung Fu Gi attivato per +3 non dà +3 a questo allievo.
 ----
 CARD: Open Palm Strike
 LEVEL: II
@@ -294,6 +324,8 @@ COMMENTS_NL:
   - Je moet de vechter uit je hand weggooien wanneer je deze combo speelt, niet later wanneer hij via boomerang terug kan komen.
 COMMENTS_DE:
   - Du musst den Kämpfer aus deiner Hand ablegen, wenn du diese Kombo-Move spielst, nicht später, wenn er durch Boomerang zurückkommen könnte.
+COMMENTS_IT:
+  - Devi scartare l'allievo dalla tua mano quando giochi questa combo, non più tardi quando potrebbe tornare grazie al boomerang.
 ----
 CARD: Barbed Wire
 LEVEL: II
@@ -309,6 +341,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dies entfernt den Kämpfer aus dem Spiel, niemals diese Ausrüstung. Barbed Wire bleibt im Dojo.
   - Ist der Kämpfer ein Spawn, der bei einem Sieg ebenfalls transformiert, bestimmst du die Reihenfolge. In beiden Reihenfolgen verlierst du diesen Kämpfer. Es bleibt kein neuer Kämpfer im Dojo.
+COMMENTS_IT:
+  - Ritira dal gioco l'allievo, mai questo equipaggiamento. Il Filo Spinato resta nel Dojo.
+  - Se l'allievo è un Girini che si trasforma anche quando vince, scegli tu l'ordine. In entrambi i casi quell'allievo è perso. Nessun nuovo allievo resta nel Dojo.
 ----
 CARD: Bullfrog
 LEVEL: II
@@ -321,6 +356,8 @@ COMMENTS_NL:
   - Metamorfose en Wedergeboorte zijn combobewegingen op deze vechter en krijgen boomerang zodra je ze speelt.
 COMMENTS_DE:
   - Metamorphose und Wiedergeburt sind Kombo-Moves auf diesem Kämpfer und erhalten Boomerang, sobald du sie spielst.
+COMMENTS_IT:
+  - Metamorfosi e Rinascita sono mosse combo su questo allievo e ottengono boomerang appena le giochi.
 ----
 CARD: Dart Frog
 LEVEL: II
@@ -333,6 +370,8 @@ COMMENTS_NL:
   - Metamorfose en Wedergeboorte tellen mee als combobewegingen die je deze ronde hebt gespeeld.
 COMMENTS_DE:
   - Metamorphose und Wiedergeburt zählen als Kombo-Moves, die du in dieser Runde gespielt hast.
+COMMENTS_IT:
+  - Metamorfosi e Rinascita contano come mosse combo giocate in questo Round.
 ----
 CARD: Snapping Turtle
 LEVEL: II
@@ -345,6 +384,8 @@ COMMENTS_NL:
   - Als je de ronde wint, kan Sparringlaarzen deze vechter terug naar je hand sturen in plaats van dat hij zichzelf verwijdert.
 COMMENTS_DE:
   - Wenn du die Runde gewinnst, können die Sparring-Stiefel diesen Kämpfer auf deine Hand zurücknehmen, statt dass er sich selbst aus dem Spiel entfernt.
+COMMENTS_IT:
+  - Quando vinci il Round, i Calzari Protettivi possono riportare questo allievo nella tua mano invece di farlo ritirare dal gioco.
 ----
 CARD: Bloated Toad
 LEVEL: II
@@ -364,6 +405,8 @@ COMMENTS_NL:
   - Dit laat je de kaart niet afleggen. Het trekken gebeurt alleen als een andere kaart hem uit je hand aflegt.
 COMMENTS_DE:
   - Das erlaubt dir nicht, die Karte abzuwerfen. Das Ziehen passiert nur, wenn eine andere Karte sie aus deiner Hand abwirft.
+COMMENTS_IT:
+  - Questa carta non ti permette di scartarla. Peschi solo quando un'altra carta la fa scartare dalla tua mano.
 ----
 CARD: Brown Snake
 LEVEL: II
@@ -411,6 +454,8 @@ COMMENTS_NL:
   - Knockout en boomerang gelden wanneer je deze combo speelt, ook als de vechter daarna transformeert naar een ander type.
 COMMENTS_DE:
   - Knockout und Boomerang gelten, wenn du diese Kombo-Move spielst, auch wenn der Kämpfer danach in einen anderen Typ transformiert.
+COMMENTS_IT:
+  - Knockout e boomerang valgono quando giochi questa combo, anche se l'allievo poi si trasforma in un tipo diverso.
 ----
 CARD: Smoke Bomb
 LEVEL: III
@@ -427,6 +472,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Du entfernst diese Ausrüstung aus dem Spiel, wenn du sie in der Aktionsphase aktivierst, statt eine Karte aus der Hand zu spielen. Danach erhält der Kämpfer +5. Das Ausspielen entfernt sie nicht, und den Kampf zu gewinnen auch nicht.
   - Der Kämpfer bleibt. Du kannst in diesem Dojo weiter handeln und dort einen Kämpfer einsetzen. „Kein Kämpfer in diesem Dojo in dieser Runde“ steht nur auf Champion’s Belt.
+COMMENTS_IT:
+  - Ritiri questo equipaggiamento quando lo attivi nella Fase Azione, invece di giocare una carta dalla mano. Poi l'allievo guadagna +5. Giocare la carta non la ritira, e vincere il combattimento non la ritira.
+  - L'allievo resta. Puoi ancora agire in quel Dojo e metterci un allievo. «Nessun allievo in questo Dojo per questo Round» vale solo per la Cintura del Campione.
 ----
 CARD: Great Crocodile
 LEVEL: III
@@ -455,6 +503,10 @@ COMMENTS_DE:
   - Diese +3 gilt einmal für jeden Kombo-Move auf diesem Kämpfer, nicht nur für den ersten. Zwei Kombo-Moves geben +6 vom Gürtel, plus die eigene Stärke dieser Kombos.
   - Der White Belt folgt derselben Regel. Liegen beide auf dem Kämpfer, gilt jeder für jeden Kombo-Move.
   - Ein Kombo-Move ohne Stärkewert gibt diese zusätzlichen +3 nicht.
+COMMENTS_IT:
+  - Questo +3 si applica una volta per ogni mossa combo giocata su quell'allievo, non solo la prima. Due mosse combo danno +6 dalla cintura, più il potere delle combo stesse.
+  - La Cintura Bianca segue la stessa regola. Se l'allievo le ha entrambe, ognuna si applica per ogni mossa combo.
+  - Una mossa combo senza valore di potere non dà questo +3 addizionale.
 ----
 CARD: Axolotl
 LEVEL: III
@@ -470,6 +522,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dieser Kämpfer verdoppelt die Grundstärke, die er von Ausrüstung erhält — die Grundstärke, die auf der Ausrüstungskarte gedruckt steht.
   - Stärke aus Fähigkeiten von Ausrüstung wird nicht verdoppelt. Nur gedruckte Grundstärke von Ausrüstung zählt.
+COMMENTS_IT:
+  - Questo allievo raddoppia il potere di base che riceve dal suo equipaggiamento — il potere di base stampato sulla carta equipaggiamento.
+  - Il potere dato dalle abilità dell'equipaggiamento non viene raddoppiato. Conta solo il potere di base stampato sull'equipaggiamento.
 ----
 CARD: Tag Team
 LEVEL: III
@@ -485,6 +540,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Boomerang: diese Kombo-Move kommt am Ende der Runde in die Cooldown-Zone statt auf den Ablagestapel.
   - Du darfst den Kämpfer, auf dem diese Kombo-Move liegt, per Switcheroo bewegen. Die +2 bleibt auf diesem Kämpfer und zieht mit ihm um.
+COMMENTS_IT:
+  - Boomerang significa che alla fine del Round questa combo va nella zona di recupero invece che nella pila degli scarti.
+  - Puoi fare uno Scambio con l'allievo su cui è giocata questa combo. Il +2 resta su quell'allievo e si sposta con lui.
 ----
 CARD: Croackers Gi
 LEVEL: III
@@ -497,6 +555,8 @@ COMMENTS_NL:
   - Boomerang wordt toegekend wanneer je de combo speelt, ook als de vechter daarna transformeert naar iets anders dan kikker/pad.
 COMMENTS_DE:
   - Boomerang wird verliehen, wenn du die Kombo-Move spielst, auch wenn der Kämpfer danach in etwas anderes als einen Frosch oder eine Kröte transformiert.
+COMMENTS_IT:
+  - Il boomerang viene assegnato quando giochi la combo, anche se l'allievo poi si trasforma in qualcosa che non è una rana o un rospo.
 ----
 CARD: Fire Salamander
 LEVEL: III
@@ -524,6 +584,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Diese Ausrüstung erlaubt zwei Ausrüstungskarten in einem Dojo.
   - Wenn die Zwillings-Sai das Dojo verlassen, bleibt die andere Ausrüstung liegen. Beide Stücke kannst du einzeln per Switcheroo bewegen.
+COMMENTS_IT:
+  - Questo equipaggiamento permette a un Dojo di avere due carte equipaggiamento.
+  - Se i Twin Sai lasciano il Dojo, l'altro equipaggiamento resta. Puoi fare uno Scambio con ciascun pezzo separatamente.
 ----
 CARD: Tipsy Turtle
 LEVEL: III
@@ -539,6 +602,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Nach dem Kampf — Sieg, Niederlage oder Unentschieden — ist dieser Kämpfer ausgeknockt.
   - Weil er auch bei einem Sieg ausgeknockt ist, kommt er nicht durch Ausrüstung auf deine Hand zurück, die verlangt, dass der Kämpfer nicht ausgeknockt ist (zum Beispiel Sparring-Stiefel).
+COMMENTS_IT:
+  - Dopo il combattimento — vittoria, sconfitta o pareggio — questo allievo va knockout.
+  - Siccome va knockout anche quando vince, non torna nella tua mano grazie a equipaggiamenti che richiedono che l'allievo non sia knockout (come i Calzari Protettivi).
 ----
 CARD: Sucker Punch
 LEVEL: III
@@ -578,6 +644,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Diese +4 gilt einmal für jeden Kombo-Move, der auf diesen Kämpfer gespielt wird. Zwei Kombo-Moves geben +8 aus dieser Fähigkeit, plus die eigene Stärke dieser Kombos.
   - Ein Kombo-Move ohne Stärkewert gibt diese zusätzliche Stärke nicht.
+COMMENTS_IT:
+  - Questo +4 si applica una volta per ogni mossa combo giocata su questo allievo. Due mosse combo danno +8 da questa abilità, più il potere delle combo stesse.
+  - Una mossa combo senza valore di potere non dà questo potere addizionale.
 ----
 CARD: Cane Toad
 LEVEL: III
@@ -593,6 +662,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Zählt jeden Kämpfer, den du in dieser Runde aus deiner Hand abgelegt hast, auch Ablegen nachdem du diese Karte gespielt hast.
   - Behalte abgelegte Kämpfer im Blick, solange diese Karte auf deiner Hand liegt.
+COMMENTS_IT:
+  - Conta ogni allievo scartato dalla tua mano in questo Round, anche quelli scartati dopo aver giocato questa carta.
+  - Tieni il conto degli scarti finché questa carta è nella tua mano.
 ----
 CARD: Oak Toad
 LEVEL: III
@@ -644,6 +716,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Diese +6 gilt einmal für jeden Kombo-Move, der auf diesen Kämpfer gespielt wird. Zwei Kombo-Moves geben +12 aus dieser Fähigkeit, plus die eigene Stärke dieser Kombos.
   - Ein Kombo-Move ohne Stärkewert gibt diese zusätzliche Stärke nicht. Boomerang auf Kombo-Moves, die auf diesen Kämpfer gespielt werden, gilt trotzdem.
+COMMENTS_IT:
+  - Questo +6 si applica una volta per ogni mossa combo giocata su questo allievo. Due mosse combo danno +12 da questa abilità, più il potere delle combo stesse.
+  - Una mossa combo senza valore di potere non dà questo potere addizionale. Il boomerang sulle mosse combo giocate su questo allievo vale comunque.
 ----
 CARD: Timeout
 LEVEL: IV
@@ -664,6 +739,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Der Bo-Stab neutralisiert die Fähigkeiten der gegnerischen Ausrüstung in diesem Dojo.
   - Wenn die Fähigkeit des Bo-Stabs selbst neutralisiert wird, kann er nichts neutralisieren. Wenn beide Kämpfer Neutralisieren-Effekte haben, heben sie sich gegenseitig auf.
+COMMENTS_IT:
+  - Il Bastone Bo neutralizza le abilità dell'equipaggiamento avversario in questo Dojo.
+  - Se l'abilità del Bastone Bo stesso è neutralizzata, non può neutralizzare nulla. Quando entrambi gli allievi hanno effetti di neutralizzazione, si annullano a vicenda.
 ----
 CARD: Rain Frog
 LEVEL: IV
@@ -695,6 +773,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Dieser Kämpfer erlaubt eine zweite Ausrüstung in seinem Dojo.
   - Der zusätzliche Ausrüstungsplatz bleibt, auch wenn der Riesensalamander ersetzt oder transformiert wird. Beide Ausrüstungen kannst du einzeln per Switcheroo bewegen.
+COMMENTS_IT:
+  - Questo allievo permette al suo Dojo di avere una seconda carta equipaggiamento.
+  - Lo spazio extra per l'equipaggiamento resta anche se la Salamandra Gigante viene sostituita o trasformata. Puoi fare uno Scambio con ciascun equipaggiamento separatamente.
 ----
 CARD: Crane Kick
 LEVEL: IV
@@ -724,6 +805,8 @@ COMMENTS_NL:
   - Kaarten die je laat zien maar niet kiest, komen onderop hun decks in willekeurige volgorde.
 COMMENTS_DE:
   - Karten, die du aufdeckst, aber nicht wählst, kommen in zufälliger Reihenfolge unter ihre Decks.
+COMMENTS_IT:
+  - Le carte rivelate ma non scelte vanno in fondo ai rispettivi mazzi in ordine casuale.
 ----
 CARD: Weapon Rack
 LEVEL: IV
@@ -749,6 +832,8 @@ COMMENTS_NL:
   - Deze combo wordt ook op elke vechter van hetzelfde type gespeeld die je bestuurt, en triggert de effecten van elke vechter apart.
 COMMENTS_DE:
   - Diese Kombo-Move wird auch auf jeden Kämpfer desselben Typs gespielt, den du kontrollierst, und löst die Effekte jedes Kämpfers einzeln aus.
+COMMENTS_IT:
+  - Questa combo viene giocata anche su ogni allievo dello stesso tipo che controlli, attivando gli effetti di ciascun allievo.
 ----
 CARD: Chameleon Skin
 LEVEL: IV
@@ -778,6 +863,8 @@ COMMENTS_NL:
   - Als je de ronde verliest met deze vechter, schuift je tegenstander de scoremarker 2 vakjes in plaats van 1.
 COMMENTS_DE:
   - Wenn du die Runde mit diesem Kämpfer verlierst, rückt der Wertungsmarker deines Gegners 2 Felder vor statt 1.
+COMMENTS_IT:
+  - Se perdi il Round con questo allievo, il tuo avversario muove il suo segnapunti di 2 spazi invece di 1.
 ----
 CARD: River Crocodile
 LEVEL: IV
@@ -841,6 +928,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Stärke von Kombo-Moves gilt in jedem Dojo, in dem dieser Kämpfer kämpft.
   - Stärke von Ausrüstung gilt nur in dem Dojo, in dem die Ausrüstung liegt.
+COMMENTS_IT:
+  - Il potere delle mosse combo vale in ogni Dojo in cui combatte questo allievo.
+  - Il potere dell'equipaggiamento vale solo nel Dojo in cui si trova l'equipaggiamento.
 ----
 CARD: Golden Gloves
 LEVEL: V
@@ -897,6 +987,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Deine Salamander erhalten die Grundstärke von Ausrüstung in angrenzenden Dojos.
   - Bonusstärke aus Fähigkeiten von Ausrüstung (Ablegekosten, bedingte Effekte usw.) bleibt bei dieser Ausrüstung und wird nicht geteilt.
+COMMENTS_IT:
+  - Le tue salamandre aggiungono il potere di base dell'equipaggiamento nei Dojo adiacenti.
+  - Il potere bonus dalle abilità dell'equipaggiamento (costi di scarto, effetti condizionali, ecc.) resta su quell'equipaggiamento e non viene condiviso.
 ----
 CARD: Toada
 LEVEL: Sensei
@@ -929,6 +1022,8 @@ COMMENTS_NL:
   - "Rondeverliezen" betekent het aantal rondes dat je tegenstander heeft gewonnen.
 COMMENTS_DE:
   - „Rundenverluste“ meint die Anzahl der Runden, die dein Gegner gewonnen hat.
+COMMENTS_IT:
+  - «Round persi» indica il numero di Round vinti dal tuo avversario.
 ----
 CARD: Crocodile Dandoo
 LEVEL: Sensei
@@ -946,6 +1041,8 @@ COMMENTS_NL:
   - "Laatste 2 draftkeuzes" zijn de 2 kaarten die je terugkrijgt in fase 2 van de draft.
 COMMENTS_DE:
   - „Letzte 2 Draft-Picks“ sind die 2 Karten, die du in Phase 2 des Drafts zurückbekommst.
+COMMENTS_IT:
+  - «Ultime 2 prese del draft» sono le 2 carte che ricevi dall'avversario nella seconda parte del draft.
 ----
 CARD: Coach Hulk
 LEVEL: Sensei
@@ -962,6 +1059,8 @@ COMMENTS_NL:
   - "Eerste 3 draftkeuzes" zijn de 3 kaarten die je trekt in fase 1 van de draft.
 COMMENTS_DE:
   - „Erste 3 Draft-Picks“ sind die 3 Karten, die du in Phase 1 des Drafts ziehst.
+COMMENTS_IT:
+  - «Prime 3 prese del draft» sono le 3 carte che peschi nella prima parte del draft.
 ----
 CARD: Master Shatter
 LEVEL: Sensei
@@ -987,6 +1086,9 @@ COMMENTS_NL:
 COMMENTS_DE:
   - Deine Ausrüstung erhält +1 Grundstärke, aber nur Ausrüstung, die bereits eine gedruckte Grundstärke hat (+N auf der Ausrüstungszeile).
   - Ausrüstung ohne gedruckte Grundstärke erhält nichts von diesem Sensei.
+COMMENTS_IT:
+  - Il tuo equipaggiamento ottiene +1 di potere di base, ma solo l'equipaggiamento che ha già un valore di potere di base stampato (+N sulla riga dell'equipaggiamento).
+  - L'equipaggiamento senza potere di base stampato non riceve nulla da questo Sensei.
 ----
 CARD: Master Toshi
 LEVEL: Sensei

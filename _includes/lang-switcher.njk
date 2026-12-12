@@ -23,6 +23,14 @@
     aria-label="{{ (i18n[lang] or i18n.en).lang.de }}"
     {% if lang == 'de' %}aria-current="page"{% endif %}
   >🇩🇪</a>
+  <a
+    href="/rules/it/{% if page.url.indexOf('/reference/') != -1 %}reference/{% endif %}"
+    hreflang="it"
+    class="lang-switcher__btn inline-flex items-center justify-center w-9 h-9 rounded-full text-lg leading-none transition hover:bg-gray-100"
+    data-set-lang="it"
+    aria-label="{{ (i18n[lang] or i18n.en).lang.it }}"
+    {% if lang == 'it' %}aria-current="page"{% endif %}
+  >🇮🇹</a>
 </div>
 <style>
   .lang-switcher__btn.is-active,

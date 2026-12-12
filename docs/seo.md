@@ -16,7 +16,7 @@ The production build generates `/sitemap.xml` from indexable pages using the sha
 
 These require the site's owner accounts; no verification token or credentials are stored in this repository.
 
-1. In Google Search Console, verify the `amfibido.com` domain using Google's supplied DNS record (or an existing verified property). Submit `https://amfibido.com/sitemap.xml`. Inspect `/`, `/shop/`, `/gameplay/`, and the three rules language URLs. Request indexing after confirming that the live test sees the updated pages.
+1. In Google Search Console, verify the `amfibido.com` domain using Google's supplied DNS record (or an existing verified property). Submit `https://amfibido.com/sitemap.xml`. Inspect `/`, `/shop/`, `/gameplay/`, and the four rules language URLs. Request indexing after confirming that the live test sees the updated pages.
 2. In Bing Webmaster Tools, import the verified Search Console property or verify the domain directly. Submit the same sitemap and inspect indexing errors.
 3. Validate homepage and shop JSON-LD using Schema.org's validator and Google's Rich Results Test. Valid semantic markup does not guarantee a rich result or ranking.
 4. Use Search Console's Performance and Page Indexing reports to establish a baseline for clicks, impressions, search terms, and indexed URLs. Compare 28-day periods after release. In the existing GA4 property, use Traffic acquisition and landing-page reports for sources such as `chatgpt.com`, `perplexity.ai`, and `copilot.microsoft.com`. Referrers can be missing, so these reports will undercount AI use; Google AI-feature traffic is included in web search reporting.

@@ -1,7 +1,7 @@
 (function () {
   var STORAGE_KEY = "amfibido_lang";
-  var SUPPORTED = ["en", "nl", "de"];
-  var translations = { en: null, nl: null, de: null };
+  var SUPPORTED = ["en", "nl", "de", "it"];
+  var translations = { en: null, nl: null, de: null, it: null };
   var loadPromise = null;
 
   function getStoredLang() {
@@ -24,7 +24,7 @@
       return html.getAttribute("data-rules-lang");
     }
     var path = window.location.pathname || "";
-    var match = path.match(/^\/rules\/(en|nl|de)(?:\/|$)/);
+    var match = path.match(/^\/rules\/(en|nl|de|it)(?:\/|$)/);
     if (match) return match[1];
     if (/\/rules\/?$/.test(path)) return null;
     return null;
@@ -40,10 +40,12 @@
       fetch("/i18n/en.json").then(function (r) { return r.json(); }),
       fetch("/i18n/nl.json").then(function (r) { return r.json(); }),
       fetch("/i18n/de.json").then(function (r) { return r.json(); }),
+      fetch("/i18n/it.json").then(function (r) { return r.json(); }),
     ]).then(function (loaded) {
       translations.en = loaded[0];
       translations.nl = loaded[1];
       translations.de = loaded[2];
+      translations.it = loaded[3];
       return translations;
     }).catch(function () {
       return translations;

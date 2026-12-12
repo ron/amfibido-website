@@ -9,7 +9,7 @@ const read = url => fs.readFileSync(path.join(output, url === '/' ? 'index.html'
 const sitemap = fs.readFileSync(path.join(output, 'sitemap.xml'), 'utf8');
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
 assert.equal(new Set(urls).size, urls.length, 'Duplicate sitemap URLs');
-const required = ['/', '/shop/', '/gameplay/', ...['en', 'nl', 'de'].flatMap(lang => [`/rules/${lang}/`, `/rules/${lang}/reference/`])];
+const required = ['/', '/shop/', '/gameplay/', ...['en', 'nl', 'de', 'it'].flatMap(lang => [`/rules/${lang}/`, `/rules/${lang}/reference/`])];
 for (const url of required) assert(urls.includes(origin + url), `Missing from sitemap: ${url}`);
 for (const absolute of urls) {
   assert(absolute.startsWith(origin) && absolute.endsWith('/'), `Non-canonical sitemap URL: ${absolute}`);
@@ -22,11 +22,11 @@ for (const url of ['/landing/', '/thankyou/', '/order-confirmation/', '/video/',
   assert(read(url).includes('noindex, follow'), `Utility page indexable: ${url}`);
   assert(!urls.includes(origin + url), `Utility page in sitemap: ${url}`);
 }
-for (const lang of ['en', 'nl', 'de']) {
+for (const lang of ['en', 'nl', 'de', 'it']) {
   for (const suffix of ['', 'reference/']) {
     const html = read(`/rules/${lang}/${suffix}`);
     assert(html.includes(`<html lang="${lang}"`));
-    for (const alternate of ['en', 'nl', 'de']) {
+    for (const alternate of ['en', 'nl', 'de', 'it']) {
       assert(html.includes(`hreflang="${alternate}" href="${origin}/rules/${alternate}/${suffix}"`));
       assert(html.includes(`href="/rules/${alternate}/${suffix}"`), 'Missing real language link');
     }
@@ -34,7 +34,7 @@ for (const lang of ['en', 'nl', 'de']) {
 }
 const hub = read('/rules/');
 assert(hub.includes('<noscript>'), 'Rules language links must work without JavaScript');
-for (const lang of ['en', 'nl', 'de']) assert(hub.includes(`href="/rules/${lang}/"`));
+for (const lang of ['en', 'nl', 'de', 'it']) assert(hub.includes(`href="/rules/${lang}/"`));
 const shop = read('/shop/');
 assert(shop.includes('<div id="shop-products">'), 'Catalog must be visible without JS');
 assert.equal((shop.match(/<button type="button" disabled aria-disabled="true"[^>]*data-product=/g) || []).length, 3, 'All buy buttons must wait for shipping detection');

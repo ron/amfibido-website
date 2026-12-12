@@ -15,7 +15,7 @@
 
     {% if lang and page.url.indexOf('/rules/') == 0 %}
     {% set languageSuffix = 'reference/' if page.url.indexOf('/reference/') != -1 else '' %}
-    {% for alternate in ['en', 'nl', 'de'] %}
+    {% for alternate in ['en', 'nl', 'de', 'it'] %}
     <link rel="alternate" hreflang="{{ alternate }}" href="https://amfibido.com/rules/{{ alternate }}/{{ languageSuffix }}">
     {% endfor %}
     <link rel="alternate" hreflang="x-default" href="https://amfibido.com/rules/en/{{ languageSuffix }}">

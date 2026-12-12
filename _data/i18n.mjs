@@ -13,4 +13,5 @@ export default {
   en: load("en"),
   nl: load("nl"),
   de: load("de"),
+  it: load("it"),
 };

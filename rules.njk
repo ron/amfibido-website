@@ -5,7 +5,7 @@ title: "Rules | Amfibido"
 description: "Download the official Amfibido game manual and learn how to play."
 permalink: /rules/
 ---
-{# Entry point: redirect to /rules/en/, /rules/nl/, or /rules/de/ from geo + localStorage #}
+{# Entry point: redirect to /rules/en/, /rules/nl/, /rules/de/, or /rules/it/ from geo + localStorage #}
 <section class="py-16 bg-[#fafaf8] min-h-[40vh] flex items-center justify-center">
   <p class="text-gray-500 text-sm">Loading rules…</p>
   <noscript>
@@ -13,6 +13,7 @@ permalink: /rules/
       <a href="/rules/en/" hreflang="en" lang="en">English</a>
       <a href="/rules/nl/" hreflang="nl" lang="nl">Nederlands</a>
       <a href="/rules/de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="/rules/it/" hreflang="it" lang="it">Italiano</a>
     </nav>
   </noscript>
 </section>
@@ -23,11 +24,12 @@ permalink: /rules/
     var target = "/rules/en/";
     if (lang === "nl") target = "/rules/nl/";
     else if (lang === "de") target = "/rules/de/";
+    else if (lang === "it") target = "/rules/it/";
     window.location.replace(target);
   }
   try {
     var stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === "nl" || stored === "en" || stored === "de") {
+    if (stored === "nl" || stored === "en" || stored === "de" || stored === "it") {
       go(stored);
       return;
     }
@@ -39,6 +41,7 @@ permalink: /rules/
       var lang = "en";
       if (cc === "NL" || cc === "BE") lang = "nl";
       else if (cc === "DE" || cc === "AT") lang = "de";
+      else if (cc === "IT" || cc === "SM" || cc === "VA") lang = "it";
       try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) {}
       go(lang);
     })

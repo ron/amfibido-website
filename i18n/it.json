@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "lang": "it",
+    "locale": "it"
+  },
+  "rules": {
+    "documentTitle": "Regole | Amfibido",
+    "description": "Manuale di Amfibido in italiano e riferimento carte per giocatori italiani.",
+    "title": "Regole del gioco",
+    "subtitle": "Manuale e riferimento carte in italiano.",
+    "manualTitle": "Manuale",
+    "manualBody": "Scarica il regolamento completo.",
+    "manualCta": "Scarica PDF",
+    "manualPdf": "/documents/Amfibido Game Manual Italiano.pdf",
+    "minamiTitle": "Chiedi a Mr. Minami",
+    "minamiBody": "Hai una domanda sulle regole? Il nostro assistente IA conosce il gioco alla perfezione e risponde subito.",
+    "minamiCta": "Avvia chat",
+    "referenceTitle": "Tutte le carte",
+    "referenceBody": "Sfoglia tutte le carte per livello e tipo — pensato per consultarle velocemente dal telefono.",
+    "referenceCta": "Vedi le carte",
+    "videoTitle": "Video tutorial",
+    "videoNoteNl": "Recensione e regole da Nox Spellenzolder (in olandese)",
+    "videoTitleEn": "Video tutorial di Amfibido",
+    "videoTitleNl": "Amfibido: recensione e regole — Nox Spellenzolder"
+  },
+  "chat": {
+    "openLabel": "Apri chat",
+    "closeLabel": "Chiudi chat",
+    "title": "Domande sulle regole",
+    "subtitle": "Con l'aiuto dell'IA",
+    "welcome": "Sono Mr Minami, conosco tutte le regole di Amfibido.",
+    "placeholder": "Fai una domanda...",
+    "errorGeneric": "Spiacente, qualcosa è andato storto. Riprova.",
+    "errorConnect": "Spiacente, non riesco a connettermi. Riprova più tardi."
+  },
+  "cardReference": {
+    "documentTitle": "Tutte le carte | Amfibido",
+    "title": "Tutte le carte",
+    "levelLabel": "Livello",
+    "typeLabel": "Tipo",
+    "empty": "Nessuna carta corrisponde a questi filtri.",
+    "close": "Chiudi",
+    "previous": "Carta precedente",
+    "next": "Carta successiva",
+    "resultCount": "{count} carte",
+    "commentsTitle": "Note sulle regole",
+    "commentsAria": "Contiene chiarimenti sulle regole",
+    "pdfLabel": "Manuale",
+    "pdfUrl": "/documents/Amfibido Game Manual Italiano.pdf",
+    "types": {
+      "fighter": "Allievo",
+      "action": "Azione",
+      "equipment": "Equipaggiamento",
+      "sensei": "Sensei"
+    }
+  },
+  "lang": {
+    "en": "Inglese",
+    "nl": "Olandese",
+    "de": "Tedesco",
+    "it": "Italiano",
+    "switchLabel": "Lingua"
+  }
+}

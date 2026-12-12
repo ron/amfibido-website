@@ -1,0 +1,19 @@
+---
+layout: base.njk
+lang: it
+permalink: /rules/it/
+eleventyComputed:
+  title: "{{ i18n.it.rules.documentTitle }}"
+  description: "{{ i18n.it.rules.description }}"
+---
+{% set lang = "it" %}
+{% set t = i18n.it.rules %}
+{% set referenceUrl = "/rules/it/reference/" %}
+
+<section class="py-4 md:py-14 bg-[#fafaf8]" data-rules-page>
+  <div class="container mx-auto px-3 md:px-6">
+    <div class="max-w-5xl mx-auto">
+      {% include "rules-content.njk" %}
+    </div>
+  </div>
+</section>

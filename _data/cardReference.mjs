@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import sharp from "sharp";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -74,7 +75,7 @@ function commentLines(block, label) {
 }
 
 function parseCardsMdComments(cardsMdPath) {
-  const commentsByName = { en: new Map(), nl: new Map(), de: new Map() };
+  const commentsByName = { en: new Map(), nl: new Map(), de: new Map(), it: new Map() };
   if (!fs.existsSync(cardsMdPath)) return commentsByName;
 
   const content = fs.readFileSync(cardsMdPath, "utf8");
@@ -92,6 +93,7 @@ function parseCardsMdComments(cardsMdPath) {
     commentsByName.en.set(key, enComments);
     commentsByName.nl.set(key, commentLines(block, "COMMENTS_NL") || enComments);
     commentsByName.de.set(key, commentLines(block, "COMMENTS_DE") || enComments);
+    commentsByName.it.set(key, commentLines(block, "COMMENTS_IT") || enComments);
   }
 
   return commentsByName;
@@ -108,7 +110,33 @@ function pairingGroupKey(filename) {
   return `${levelRaw}_${typeRaw}_${subtypeRaw}`;
 }
 
-function buildLocalizedCommentsByFilename(imagesRoot, enRaw, commentsByName, folderCode) {
+// Translated cards share artwork with the English card. Pair them by comparing
+// a small greyscale fingerprint of the art area (title bar and text box excluded).
+async function artFingerprint(file) {
+  const { width, height } = await sharp(file).metadata();
+  return sharp(file)
+    .extract({
+      left: Math.round(width * 0.08),
+      top: Math.round(height * 0.14),
+      width: Math.round(width * 0.84),
+      height: Math.round(height * 0.42),
+    })
+    .resize(24, 16, { fit: "fill" })
+    .greyscale()
+    .raw()
+    .toBuffer();
+}
+
+function fingerprintDistance(a, b) {
+  let sum = 0;
+  for (let i = 0; i < a.length; i += 1) {
+    const d = a[i] - b[i];
+    sum += d * d;
+  }
+  return sum;
+}
+
+async function buildLocalizedCommentsByFilename(imagesRoot, enRaw, commentsByName, folderCode) {
   const commentsByFilename = new Map();
   const langDir = path.join(imagesRoot, folderCode);
   const langKey = folderCode.toLowerCase();
@@ -136,34 +164,47 @@ function buildLocalizedCommentsByFilename(imagesRoot, enRaw, commentsByName, fol
 
   for (const [group, enCards] of enGroups) {
     const langFilenames = langGroups.get(group);
-    if (!langFilenames || langFilenames.length !== enCards.length) continue;
-
-    const enSorted = enCards
-      .map((parsed) => ({
-        parsed,
-        size: fs.statSync(path.join(imagesRoot, "EN", parsed.filename)).size,
-        comments:
-          (langComments && langComments.get(normalizeCardName(parsed.name))) ||
-          commentsByName.en.get(normalizeCardName(parsed.name)) ||
-          null,
-      }))
-      .sort(
-        (a, b) =>
-          a.size - b.size || a.parsed.filename.localeCompare(b.parsed.filename)
+    if (!langFilenames || langFilenames.length !== enCards.length) {
+      console.warn(
+        `[cardReference] ${folderCode}: group ${group} has ${langFilenames ? langFilenames.length : 0} cards, EN has ${enCards.length}; rules notes skipped`
       );
+      continue;
+    }
 
-    const langSorted = langFilenames
-      .map((filename) => ({
-        filename,
-        size: fs.statSync(path.join(langDir, filename)).size,
-      }))
-      .sort((a, b) => a.size - b.size || a.filename.localeCompare(b.filename));
+    const commentsFor = (parsed) =>
+      (langComments && langComments.get(normalizeCardName(parsed.name))) ||
+      commentsByName.en.get(normalizeCardName(parsed.name)) ||
+      null;
 
-    for (let i = 0; i < enSorted.length; i += 1) {
-      const comments = enSorted[i].comments;
-      if (comments) {
-        commentsByFilename.set(langSorted[i].filename, comments);
-      }
+    if (enCards.length === 1) {
+      const comments = commentsFor(enCards[0]);
+      if (comments) commentsByFilename.set(langFilenames[0], comments);
+      continue;
+    }
+
+    const enPrints = await Promise.all(
+      enCards.map((parsed) => artFingerprint(path.join(imagesRoot, "EN", parsed.filename)))
+    );
+    const langPrints = await Promise.all(
+      langFilenames.map((filename) => artFingerprint(path.join(langDir, filename)))
+    );
+
+    // Greedy assignment: closest pairs first.
+    const pairs = [];
+    enPrints.forEach((enPrint, i) =>
+      langPrints.forEach((langPrint, j) =>
+        pairs.push({ i, j, d: fingerprintDistance(enPrint, langPrint) })
+      )
+    );
+    pairs.sort((a, b) => a.d - b.d);
+    const usedEn = new Set();
+    const usedLang = new Set();
+    for (const { i, j } of pairs) {
+      if (usedEn.has(i) || usedLang.has(j)) continue;
+      usedEn.add(i);
+      usedLang.add(j);
+      const comments = commentsFor(enCards[i]);
+      if (comments) commentsByFilename.set(langFilenames[j], comments);
     }
   }
 
@@ -216,7 +257,7 @@ function loadLanguageRaw(code, imagesRoot) {
     .filter((parsed) => parsed && parsed.type);
 }
 
-function buildCardReference() {
+async function buildCardReference() {
   const imagesRoot = path.join(__dirname, "..", "images");
   const cardsMdPath = path.join(__dirname, "..", "context", "cards.md");
   const commentsByName = parseCardsMdComments(cardsMdPath);
@@ -249,12 +290,12 @@ function buildCardReference() {
       };
     }
 
-    for (const slug of ["nl", "de"]) {
+    for (const slug of ["nl", "de", "it"]) {
       if (!cardLanguages.includes(slug)) continue;
 
       const code = slug.toUpperCase();
       const commentsByFilename = cardLanguages.includes("en")
-        ? buildLocalizedCommentsByFilename(imagesRoot, enRaw, commentsByName, code)
+        ? await buildLocalizedCommentsByFilename(imagesRoot, enRaw, commentsByName, code)
         : new Map();
       const raw = loadLanguageRaw(code, imagesRoot);
       const cards = raw.map((parsed) => {
@@ -270,7 +311,7 @@ function buildCardReference() {
     }
   }
 
-  const uiLanguages = ["en", "nl", "de"];
+  const uiLanguages = ["en", "nl", "de", "it"];
   const fallbackSlug = cardLanguages.includes("en")
     ? "en"
     : cardLanguages.includes("nl")
@@ -285,4 +326,4 @@ function buildCardReference() {
   };
 }
 
-export default buildCardReference();
+export default buildCardReference;
