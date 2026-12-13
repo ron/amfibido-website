@@ -33,6 +33,14 @@
     "errorGeneric": "Sorry, something went wrong. Please try again.",
     "errorConnect": "Sorry, I couldn't connect. Please try again later."
   },
+  "consent": {
+    "label": "Cookie consent",
+    "text": "We would like to use cookies to see which ads and posts bring players to Amfibido (Google Analytics, Meta, TikTok). Nothing is tracked unless you accept.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "privacy": "Privacy",
+    "settings": "Cookie settings"
+  },
   "cardReference": {
     "documentTitle": "All cards | Amfibido",
     "title": "All cards",

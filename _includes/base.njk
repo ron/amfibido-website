@@ -48,15 +48,8 @@
     <!-- Structured data is serialized to keep JSON valid and script-safe. -->
     <script type="application/ld+json">{{ page.url | structuredData(title, description, lang or 'en') | safe }}</script>
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5R1CRKZ1F"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-C5R1CRKZ1F');
-    </script>
+    <!-- Analytics: GA4 / Meta / TikTok, only after cookie consent (docs/tracking.md) -->
+    {% include "tracking.njk" %}
 
     <style>
       /* Custom color variables */
@@ -297,6 +290,10 @@
             <div class="mt-8 text-center">
               <p class="text-white/70 text-sm mb-2">© Amfibido 2026. All Rights Reserved.</p>
               <a href="{{ '/terms/' | url }}" class="text-white/50 hover:text-white/70 text-xs transition-colors">Terms, Conditions & Privacy</a>
+              {% if tracking.consentBanner %}
+              <span class="text-white/30 text-xs mx-1">·</span>
+              <a href="#" data-consent-open data-consent-label class="text-white/50 hover:text-white/70 text-xs transition-colors">Cookie settings</a>
+              {% endif %}
               <p class="text-white/40 text-xs mt-3">Roca Games · Kraijenhoffstraat 52, 5612 PZ Eindhoven, Netherlands · KvK 98612654</p>
             </div>
           </div>

@@ -25,7 +25,7 @@ permalink: /rules/
     if (lang === "nl") target = "/rules/nl/";
     else if (lang === "de") target = "/rules/de/";
     else if (lang === "it") target = "/rules/it/";
-    window.location.replace(target);
+    window.location.replace(target + window.location.search + window.location.hash);
   }
   try {
     var stored = localStorage.getItem(STORAGE_KEY);

@@ -1,0 +1,10 @@
+{#- Analytics; gated behind the consent banner when tracking.consentBanner is true. IDs live in _data/tracking.json; logic in js/tracking.js; see docs/tracking.md. -#}
+<script>
+  window.AMF_TRACKING = {{ tracking | json | safe }};
+  window.AMF_CONSENT_I18N = { en: {{ i18n.en.consent | json | safe }}, nl: {{ i18n.nl.consent | json | safe }}, de: {{ i18n.de.consent | json | safe }}, it: {{ i18n.it.consent | json | safe }} };
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  {% if tracking.consentBanner %}gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });{% endif %}
+  window.amfTrack = function(){ (window.__amfQ = window.__amfQ || []).push(arguments); return false; };
+</script>
+<script src="{{ '/js/tracking.js' | url }}?v={{ buildTime }}" defer></script>

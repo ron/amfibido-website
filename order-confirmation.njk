@@ -122,6 +122,13 @@ description: "Thank you for your Amfibido purchase! Your order is being prepared
         </div>
       </div>
 
+      <!-- BoardGameGeek -->
+      <p class="text-center text-gray-600 mb-8">
+        Once you've played, please
+        <a href="https://boardgamegeek.com/boardgame/459510/amfibido-a-dojo-duel" target="_blank" rel="noopener noreferrer" class="text-[#2d5a27] font-semibold hover:underline">rate Amfibido on BoardGameGeek</a>.
+        It really helps a small game get found.
+      </p>
+
       <!-- Questions -->
       <div class="text-center">
         <h3 class="text-lg font-headings font-semibold text-[#2d5a27] mb-2">Questions about your order?</h3>
@@ -160,6 +167,24 @@ description: "Thank you for your Amfibido purchase! Your order is being prepared
     </div>
   </div>
 </section>
+
+<script>
+(function () {
+  // Stripe redirects here with ?p=<product key>&session_id=<Checkout Session id> (docs/tracking.md).
+  const PRODUCTS = {{ products | json | safe }};
+  const params = new URLSearchParams(window.location.search);
+  const key = params.get('p');
+  const product = PRODUCTS[key];
+  if (!product) return;
+  const sessionId = params.get('session_id') || '';
+  const guard = 'amf_purchase_' + (sessionId || key);
+  try { if (sessionStorage.getItem(guard)) return; } catch (e) {}
+  amfTrack('purchase', { id: key, name: product.name, value: Number(product.price) }, {
+    transactionId: sessionId || undefined,
+    onSent: function () { try { sessionStorage.setItem(guard, '1'); } catch (e) {} }
+  });
+})();
+</script>
 
 <style>
   @keyframes checkmark {

@@ -16,14 +16,8 @@
     <link rel="icon" href="{{ '/images/favicon.png' | url }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ '/images/favicon.png' | url }}">
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5R1CRKZ1F"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-C5R1CRKZ1F');
-    </script>
+    <!-- Analytics: GA4 / Meta / TikTok, only after cookie consent (docs/tracking.md) -->
+    {% include "tracking.njk" %}
 
     <style>
       /* Custom color variables */
@@ -457,6 +451,9 @@
             </a>
           </div>
           <p class="text-white/60 text-sm">© Amfibido 2025. All Rights Reserved.</p>
+{% if tracking.consentBanner %}
+          <a href="#" data-consent-open data-consent-label class="text-white/50 hover:text-white/80 text-xs">Cookie settings</a>
+{% endif %}
         </div>
       </div>
     </footer>

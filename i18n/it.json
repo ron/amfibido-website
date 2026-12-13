@@ -33,6 +33,14 @@
     "errorGeneric": "Spiacente, qualcosa è andato storto. Riprova.",
     "errorConnect": "Spiacente, non riesco a connettermi. Riprova più tardi."
   },
+  "consent": {
+    "label": "Consenso ai cookie",
+    "text": "Vorremmo usare i cookie per capire quali annunci e post portano giocatori su Amfibido (Google Analytics, Meta, TikTok). Senza il tuo consenso non tracciamo nulla.",
+    "accept": "Accetta",
+    "decline": "Rifiuta",
+    "privacy": "Privacy",
+    "settings": "Impostazioni cookie"
+  },
   "cardReference": {
     "documentTitle": "Tutte le carte | Amfibido",
     "title": "Tutte le carte",

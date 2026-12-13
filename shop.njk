@@ -272,6 +272,7 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
   const PRODUCT_DATA = {
     game: {
       title: {{ products['game'].name | json | safe }},
+      value: {{ products['game'].price }},
       price: '€{{ products['game'].price | replace('.', ',') }}',
       images: [
         '{{ "/images/shop/amfibido-game.png" | url }}',
@@ -285,6 +286,7 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
     },
     'game-playmats': {
       title: {{ products['game-playmats'].name | json | safe }},
+      value: {{ products['game-playmats'].price }},
       price: '€{{ products['game-playmats'].price | replace('.', ',') }}',
       images: [
         '{{ "/images/shop/amfibido-game-playmats.png" | url }}',
@@ -300,6 +302,7 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
     },
     bundle: {
       title: {{ products['bundle'].name | json | safe }},
+      value: {{ products['bundle'].price }},
       price: '€{{ products['bundle'].price | replace('.', ',') }}',
       images: [
         '{{ "/images/shop/amfibido-game-playmats-dice.png" | url }}',
@@ -318,6 +321,26 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
   };
 
   let currentStripeLink = null;
+  let currentProductKey = null;
+
+  function trackingProduct(key) {
+    return { id: key, name: PRODUCT_DATA[key].title, value: PRODUCT_DATA[key].value };
+  }
+
+  // Consent-gated (js/tracking.js): only sent once the visitor accepts cookies.
+  // Never let a tracking problem block a sale.
+  function track(...args) {
+    try { return window.amfTrack ? window.amfTrack(...args) : false; } catch (e) { return false; }
+  }
+  track('view_item', Object.keys(PRODUCT_DATA).map(trackingProduct));
+
+  // Forward this visit's UTM tags to Stripe so Checkout Sessions record the campaign.
+  function withUtm(link) {
+    const utm = window.amfUtm ? window.amfUtm() : {};
+    const url = new URL(link);
+    Object.keys(utm).forEach(k => url.searchParams.set(k, utm[k]));
+    return url.toString();
+  }
   let currentCountry = 'NL';
   let currentSlide = 0;
   let totalSlides = 0;
@@ -376,6 +399,7 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
     const product = PRODUCT_DATA[productKey];
     const links = STRIPE_LINKS[currentCountry] || STRIPE_LINKS['NL'];
     currentStripeLink = links[productKey];
+    currentProductKey = productKey;
 
     // Build carousel
     totalSlides = product.images.length;
@@ -444,7 +468,14 @@ description: "Buy Amfibido, the strategic 2-player card game. Get the complete g
     }
     
     if (currentStripeLink) {
-      window.location.href = currentStripeLink;
+      const target = withUtm(currentStripeLink);
+      // Give the analytics beacons a moment before leaving for Stripe.
+      const sent = track('begin_checkout', trackingProduct(currentProductKey));
+      checkoutBtn.disabled = true;
+      setTimeout(() => {
+        checkoutBtn.disabled = false;
+        window.location.href = target;
+      }, sent ? 300 : 0);
     }
   }
 

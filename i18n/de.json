@@ -33,6 +33,14 @@
     "errorGeneric": "Sorry, etwas ist schiefgelaufen. Bitte versuche es erneut.",
     "errorConnect": "Sorry, ich konnte keine Verbindung herstellen. Bitte versuche es später erneut."
   },
+  "consent": {
+    "label": "Cookie-Einwilligung",
+    "text": "Wir möchten Cookies verwenden, um zu sehen, welche Anzeigen und Beiträge Spieler zu Amfibido bringen (Google Analytics, Meta, TikTok). Ohne deine Zustimmung wird nichts erfasst.",
+    "accept": "Akzeptieren",
+    "decline": "Ablehnen",
+    "privacy": "Datenschutz",
+    "settings": "Cookie-Einstellungen"
+  },
   "cardReference": {
     "documentTitle": "Alle Karten | Amfibido",
     "title": "Alle Karten",

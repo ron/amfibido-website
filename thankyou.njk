@@ -15,32 +15,9 @@
     <link rel="icon" href="{{ '/images/favicon.png' | url }}" type="image/png">
     <link rel="apple-touch-icon" href="{{ '/images/favicon.png' | url }}">
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C5R1CRKZ1F"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-C5R1CRKZ1F');
-    </script>
-
-    <!-- Meta Pixel Code -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1786770095376302');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=1786770095376302&ev=PageView&noscript=1"
-    /></noscript>
-    <!-- End Meta Pixel Code -->
+    <!-- Analytics: GA4 / Meta / TikTok, only after cookie consent (docs/tracking.md) -->
+    {% include "tracking.njk" %}
+    <script>amfTrack("lead");</script>
 
     <style>
       /* Custom color variables */
@@ -233,6 +210,9 @@
           </a>
           <p class="text-white/80 mb-6">Master the art of combat in this strategic card battle game</p>
           <p class="text-white/60 text-sm">© Amfibido 2025. All Rights Reserved.</p>
+{% if tracking.consentBanner %}
+          <a href="#" data-consent-open data-consent-label class="text-white/50 hover:text-white/80 text-xs">Cookie settings</a>
+{% endif %}
         </div>
       </div>
     </footer>

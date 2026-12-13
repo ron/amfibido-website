@@ -33,6 +33,14 @@
     "errorGeneric": "Sorry, er ging iets mis. Probeer het opnieuw.",
     "errorConnect": "Sorry, ik kon geen verbinding maken. Probeer het later opnieuw."
   },
+  "consent": {
+    "label": "Cookietoestemming",
+    "text": "We willen graag cookies gebruiken om te zien welke advertenties en posts spelers naar Amfibido brengen (Google Analytics, Meta, TikTok). Zonder jouw akkoord meten we niets.",
+    "accept": "Accepteren",
+    "decline": "Weigeren",
+    "privacy": "Privacy",
+    "settings": "Cookie-instellingen"
+  },
   "cardReference": {
     "documentTitle": "Alle kaarten | Amfibido",
     "title": "Alle kaarten",
